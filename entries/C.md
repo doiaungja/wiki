@@ -1,0 +1,1 @@
+C is a foundational language to understand how the computer works.
